@@ -1,11 +1,11 @@
 "use client"
 
 import { useState } from "react"
-import { 
-  Plus, 
-  Shield, 
-  Clock, 
-  CheckCircle2, 
+import {
+  Plus,
+  Shield,
+  Clock,
+  CheckCircle2,
   MessageSquare,
   Star,
   ChevronRight,
@@ -40,7 +40,7 @@ export function ClienteView() {
       id: "1",
       titulo: "Desarrollo de aplicación móvil en React Native",
       categoria: "Programación",
-      presupuesto: 5000,
+      presupuesto: 15000000,
       estado: "en_progreso",
       fechaCreacion: "Hace 3 días",
       propuestas: 8,
@@ -54,7 +54,7 @@ export function ClienteView() {
       id: "2",
       titulo: "Diseño de logo e identidad corporativa",
       categoria: "Diseño",
-      presupuesto: 1500,
+      presupuesto: 2500000,
       estado: "abierto",
       fechaCreacion: "Hace 1 día",
       propuestas: 12,
@@ -63,7 +63,7 @@ export function ClienteView() {
       id: "3",
       titulo: "Redacción de tesis sobre inteligencia artificial",
       categoria: "Redacción",
-      presupuesto: 2000,
+      presupuesto: 4000000,
       estado: "completado",
       fechaCreacion: "Hace 2 semanas",
       propuestas: 5,
@@ -77,7 +77,7 @@ export function ClienteView() {
       id: "4",
       titulo: "Clases particulares de cálculo diferencial",
       categoria: "Tutorías",
-      presupuesto: 800,
+      presupuesto: 150000,
       estado: "abierto",
       fechaCreacion: "Hace 5 horas",
       propuestas: 3,
@@ -114,7 +114,7 @@ export function ClienteView() {
             Gestiona todas tus chambas en un solo lugar
           </p>
         </div>
-        <Button 
+        <Button
           onClick={() => setShowNuevaChambaModal(true)}
           className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-3xl px-6"
         >
@@ -203,7 +203,7 @@ export function ClienteView() {
                     {pedido.titulo}
                   </h3>
                   <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
-                    <span>Presupuesto: ${pedido.presupuesto.toLocaleString()} MXN</span>
+                    <span>Presupuesto: ${pedido.presupuesto.toLocaleString()} COP</span>
                     <span>{pedido.fechaCreacion}</span>
                     <span>{pedido.propuestas} propuestas</span>
                   </div>
@@ -243,9 +243,9 @@ export function ClienteView() {
       </div>
 
       {/* Modals */}
-      <NuevaChambaModal 
-        open={showNuevaChambaModal} 
-        onClose={() => setShowNuevaChambaModal(false)} 
+      <NuevaChambaModal
+        open={showNuevaChambaModal}
+        onClose={() => setShowNuevaChambaModal(false)}
       />
       <ProposalDetailModal
         open={!!selectedPedido}

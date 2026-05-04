@@ -1,9 +1,9 @@
 "use client"
 
-import { 
-  X, 
-  Shield, 
-  CheckCircle2, 
+import {
+  X,
+  Shield,
+  CheckCircle2,
   Star,
   Clock,
   MessageSquare
@@ -41,7 +41,7 @@ const mockPropuestas = [
       verificado: true,
       completados: 47,
     },
-    precio: 4500,
+    precio: 14000000,
     diasEntrega: 14,
     mensaje: "Tengo más de 5 años de experiencia en desarrollo móvil con React Native. He completado proyectos similares y puedo comenzar de inmediato.",
   },
@@ -53,7 +53,7 @@ const mockPropuestas = [
       verificado: true,
       completados: 32,
     },
-    precio: 5200,
+    precio: 16500000,
     diasEntrega: 10,
     mensaje: "Desarrolladora senior con experiencia en fintech. Puedo entregar el proyecto en menos tiempo con calidad garantizada.",
   },
@@ -65,7 +65,7 @@ const mockPropuestas = [
       verificado: false,
       completados: 18,
     },
-    precio: 3800,
+    precio: 13000000,
     diasEntrega: 21,
     mensaje: "Puedo ayudarte con tu proyecto. Tengo experiencia en React Native y estoy disponible para comenzar esta semana.",
   },
@@ -99,19 +99,19 @@ export function ProposalDetailModal({ open, onClose, pedido }: ProposalDetailMod
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center">
       {/* Backdrop */}
-      <div 
+      <div
         className="absolute inset-0 bg-foreground/50 backdrop-blur-sm"
         onClick={onClose}
       />
-      
+
       {/* Modal */}
       <div className="relative bg-card rounded-3xl shadow-2xl w-full max-w-3xl mx-4 max-h-[90vh] overflow-y-auto">
         {/* Header */}
         <div className="flex items-center justify-between p-6 border-b border-border">
           <h2 className="text-xl font-bold text-foreground">Detalles del Pedido</h2>
-          <Button 
-            variant="ghost" 
-            size="icon" 
+          <Button
+            variant="ghost"
+            size="icon"
             onClick={onClose}
             className="rounded-xl"
           >
@@ -133,7 +133,7 @@ export function ProposalDetailModal({ open, onClose, pedido }: ProposalDetailMod
           </div>
           <h3 className="text-lg font-semibold text-foreground mb-2">{pedido.titulo}</h3>
           <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
-            <span>Presupuesto: <span className="font-semibold text-foreground">${pedido.presupuesto.toLocaleString()} MXN</span></span>
+            <span>Presupuesto: <span className="font-semibold text-foreground">${pedido.presupuesto.toLocaleString()} COP</span></span>
             <span>{pedido.fechaCreacion}</span>
           </div>
         </div>
@@ -192,7 +192,7 @@ export function ProposalDetailModal({ open, onClose, pedido }: ProposalDetailMod
                       <div className="flex flex-wrap items-center gap-4 text-sm">
                         <span className="flex items-center gap-1 text-foreground font-medium">
                           <span className="text-muted-foreground">Precio:</span>
-                          ${propuesta.precio.toLocaleString()} MXN
+                          ${propuesta.precio.toLocaleString()} COP
                         </span>
                         <span className="flex items-center gap-1 text-foreground">
                           <Clock className="w-4 h-4 text-muted-foreground" />

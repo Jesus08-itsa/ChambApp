@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { 
+import {
   Search,
   Filter,
   Shield,
@@ -48,13 +48,13 @@ export function ProveedorView() {
       titulo: "Desarrollo de API REST con Node.js y Express",
       descripcion: "Necesito desarrollar una API completa para mi aplicación de e-commerce. Debe incluir autenticación JWT, manejo de productos, carrito de compras y pasarela de pago.",
       categoria: "Programación",
-      presupuesto: 8000,
+      presupuesto: 12000000,
       fechaPublicacion: "Hace 2 horas",
       cliente: {
         nombre: "Roberto Silva",
         calificacion: 4.8,
         verificado: true,
-        ubicacion: "Ciudad de México",
+        ubicacion: "Bogotá",
       },
       habilidadesRequeridas: ["Node.js", "Express", "MongoDB", "JWT"],
       propuestas: 5,
@@ -64,13 +64,13 @@ export function ProveedorView() {
       titulo: "Diseño de interfaz de usuario para aplicación fintech",
       descripcion: "Busco diseñador UX/UI experimentado para crear las pantallas de una aplicación de finanzas personales. Se requieren mínimo 15 pantallas en Figma.",
       categoria: "Diseño",
-      presupuesto: 4500,
+      presupuesto: 6500000,
       fechaPublicacion: "Hace 5 horas",
       cliente: {
         nombre: "Laura González",
         calificacion: 5.0,
         verificado: true,
-        ubicacion: "Guadalajara",
+        ubicacion: "Medellín",
       },
       habilidadesRequeridas: ["Figma", "UX Design", "UI Design", "Prototyping"],
       propuestas: 12,
@@ -80,13 +80,13 @@ export function ProveedorView() {
       titulo: "Redacción de contenido SEO para blog tecnológico",
       descripcion: "Necesito 10 artículos de 1500 palabras cada uno sobre temas de tecnología y startups. Deben estar optimizados para SEO.",
       categoria: "Redacción",
-      presupuesto: 2500,
+      presupuesto: 3000000,
       fechaPublicacion: "Hace 8 horas",
       cliente: {
         nombre: "Miguel Fernández",
         calificacion: 4.6,
         verificado: true,
-        ubicacion: "Monterrey",
+        ubicacion: "Cali",
       },
       habilidadesRequeridas: ["SEO", "Redacción", "Tecnología", "Marketing"],
       propuestas: 8,
@@ -96,13 +96,13 @@ export function ProveedorView() {
       titulo: "Tutor de programación en Python para principiantes",
       descripcion: "Busco tutor para clases particulares de Python. Nivel principiante, 2 horas por semana durante 2 meses. Preferentemente por videollamada.",
       categoria: "Tutorías",
-      presupuesto: 1200,
+      presupuesto: 1800000,
       fechaPublicacion: "Hace 1 día",
       cliente: {
         nombre: "Patricia Luna",
         calificacion: 4.9,
         verificado: true,
-        ubicacion: "Puebla",
+        ubicacion: "Barranquilla",
       },
       habilidadesRequeridas: ["Python", "Docencia", "Paciencia"],
       propuestas: 15,
@@ -112,13 +112,13 @@ export function ProveedorView() {
       titulo: "Desarrollo de landing page con animaciones",
       descripcion: "Necesito una landing page moderna con animaciones en React. Debe ser responsive y optimizada para conversión.",
       categoria: "Programación",
-      presupuesto: 3500,
+      presupuesto: 4500000,
       fechaPublicacion: "Hace 3 horas",
       cliente: {
         nombre: "José Ramírez",
         calificacion: 4.7,
         verificado: false,
-        ubicacion: "Querétaro",
+        ubicacion: "Bucaramanga",
       },
       habilidadesRequeridas: ["React", "CSS", "Animaciones", "Landing Pages"],
       propuestas: 7,
@@ -157,8 +157,8 @@ export function ProveedorView() {
               className="pl-12 rounded-3xl border-2"
             />
           </div>
-          <Button 
-            variant="outline" 
+          <Button
+            variant="outline"
             className="rounded-3xl gap-2 md:hidden"
             onClick={() => setShowFilters(!showFilters)}
           >
@@ -173,11 +173,10 @@ export function ProveedorView() {
             <button
               key={categoria}
               onClick={() => setSelectedCategoria(categoria)}
-              className={`px-4 py-2 rounded-3xl text-sm font-medium transition-all ${
-                selectedCategoria === categoria
+              className={`px-4 py-2 rounded-3xl text-sm font-medium transition-all ${selectedCategoria === categoria
                   ? "bg-primary text-primary-foreground"
                   : "bg-muted text-muted-foreground hover:bg-muted/80"
-              }`}
+                }`}
             >
               {categoria}
             </button>
@@ -271,14 +270,14 @@ export function ProveedorView() {
                     <span className="text-2xl font-bold">
                       {chamba.presupuesto.toLocaleString()}
                     </span>
-                    <span className="text-sm text-muted-foreground">MXN</span>
+                    <span className="text-sm text-muted-foreground">COP</span>
                   </div>
                   <span className="text-sm text-muted-foreground flex items-center justify-end gap-1">
                     <Calendar className="w-3 h-3" />
                     {chamba.propuestas} propuestas
                   </span>
                 </div>
-                <Button 
+                <Button
                   onClick={() => setSelectedChamba(chamba)}
                   className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-3xl px-6"
                 >

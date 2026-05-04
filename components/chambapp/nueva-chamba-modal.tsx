@@ -159,7 +159,7 @@ export function NuevaChambaModal({ open, onClose }: NuevaChambaModalProps) {
               {/* Budget */}
               <div className="space-y-2">
                 <Label htmlFor="presupuesto" className="text-foreground font-medium">
-                  Presupuesto (MXN)
+                  Presupuesto (COP)
                 </Label>
                 <div className="relative">
                   <DollarSign className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />

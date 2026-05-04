@@ -134,7 +134,7 @@ export function EnviarPropuestaModal({ open, onClose, chamba }: EnviarPropuestaM
                 </span>
               </div>
               <div className="mt-3 text-sm text-muted-foreground">
-                Presupuesto del cliente: <span className="font-semibold text-foreground">${chamba.presupuesto.toLocaleString()} MXN</span>
+                Presupuesto del cliente: <span className="font-semibold text-foreground">${chamba.presupuesto.toLocaleString()} COP</span>
               </div>
             </div>
 
@@ -143,7 +143,7 @@ export function EnviarPropuestaModal({ open, onClose, chamba }: EnviarPropuestaM
               {/* Price */}
               <div className="space-y-2">
                 <Label htmlFor="precio" className="text-foreground font-medium">
-                  Tu Precio (MXN)
+                  Tu Precio (COP)
                 </Label>
                 <div className="relative">
                   <DollarSign className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
