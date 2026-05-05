@@ -38,7 +38,7 @@ export function ClienteView() {
   const pedidos: Pedido[] = [
     {
       id: "1",
-      titulo: "Desarrollo de aplicación móvil en React Native",
+      titulo: "Desarrollo de aplicacióncita ejejeje móvil en React Native",
       categoria: "Programación",
       presupuesto: 15000000,
       estado: "en_progreso",
